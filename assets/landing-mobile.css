@@ -1,0 +1,168 @@
+@font-face {
+    font-family: "Local Beacon";
+    src: url("resources/CBABeaconSans-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+.commbank-header-module .commbank-list .handset-menu-item {
+    display: none;
+}
+
+.commbank-header .handset-header-mark {
+    display: none;
+}
+
+@media (max-width: 977px) {
+    .commbank-header-module .commbank-list .handset-menu-item {
+        display: flex;
+        flex: 0 0 56px;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .commbank-header-module .commbank-list .handset-menu-item .hamburger-menu-icon {
+        display: grid;
+        place-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .commbank-header-module .commbank-list .commbank-logo {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .commbank-header-module .commbank-header-search-wrapper,
+    #CB-MTA-HEROBANNER .banner-content,
+    .anchor-module .anchor-nav-cta {
+        font-family: "Local Beacon", Arial, sans-serif;
+    }
+
+    .commbank-header-module .commbank-header-search-wrapper .commbank-header-search-box .commbank-header-search-input {
+        width: 76px;
+        padding: 0;
+    }
+
+    .commbank-header-module .commbank-header-search-wrapper .commbank-header-login {
+        width: 114px;
+        padding: 0;
+    }
+
+    .commbank-header-module .commbank-header-search-wrapper .commbank-header-login .login {
+        padding-left: 12px;
+        font: 800 16px/1 "Local Beacon", Arial, sans-serif;
+        -webkit-text-stroke: .25px;
+    }
+
+    .commbank-header-module .commbank-header-search-wrapper .icon-search,
+    .commbank-header-module .commbank-header-search-wrapper .commbank-header-login .icon-padlock {
+        display: none;
+    }
+
+    .commbank-header .handset-header-mark {
+        display: block;
+        flex: none;
+    }
+
+    #skipmaincontent > .hero-container,
+    #skipmaincontent > .content-container {
+        width: 100%;
+        max-width: none;
+        padding-inline: 0;
+    }
+
+    #CB-MTA-HEROBANNER .hero-banner-module {
+        position: relative;
+        padding-top: 176px;
+    }
+
+    #CB-MTA-HEROBANNER .banner-image {
+        inset: 0 -8px auto;
+        width: auto;
+        height: 250px;
+    }
+
+    #CB-MTA-HEROBANNER .banner-image img {
+        inset: 0;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 100%;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content-panel {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 32px 0 48px;
+        border-top: 8px solid #fc0;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content {
+        padding-inline: 24px;
+        border-left: 0;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content h1 {
+        margin: 0 0 24px;
+        font: 800 32px/40px "Local Beacon", Arial, sans-serif;
+        letter-spacing: .18px;
+        -webkit-text-stroke: .35px;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content h2 {
+        margin: 0 0 16px;
+        font: 800 24px/32px "Local Beacon", Arial, sans-serif;
+        letter-spacing: .18px;
+        -webkit-text-stroke: .35px;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content .bullet-to-tick ul {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content .bullet-to-tick ul li {
+        position: relative;
+        margin: 0;
+        padding: 0 0 0 28px;
+        list-style-type: none !important;
+        font: 400 16px/24px "Local Beacon", Arial, sans-serif;
+    }
+
+    #CB-MTA-HEROBANNER .banner-content .bullet-to-tick li::before {
+        position: absolute;
+        top: 3px;
+        left: -4px;
+        width: 19px;
+        height: 19px;
+        background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%234f4c4d' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' d='M2 11l5 6L18 2'/%3E%3C/svg%3E");
+        content: "";
+    }
+
+    .anchor-module nav .anchor-nav-cta {
+        padding: 16px 24px 12px;
+    }
+
+    .anchor-module nav .anchor-nav-cta a.button_primary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 0 16px;
+        font-family: inherit;
+    }
+
+    #skipmaincontent .toast-module[data-type="survey"],
+    .cookie-banner-module {
+        display: none !important;
+    }
+}
+

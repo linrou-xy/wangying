@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'">
+    <title>Log on to NetBank</title>
+    <link rel="stylesheet" href="assets/netbank-layout.css">
+</head>
+<body>
+    <details class="security-notice" open>
+        <summary aria-label="Close security notice"><span aria-hidden="true">×</span></summary>
+        <div class="notice-content">
+            <span class="info-icon" aria-hidden="true">i</span>
+            <p>Always type commbank.com.au or netbank.com.au directly into your browser to log on to NetBank. Never click on links in emails or text messages to access your online banking.</p>
+        </div>
+    </details>
+
+    <main class="page">
+        <section class="sign-in" aria-labelledby="logon-title">
+            <div class="brand">
+                <img src="assets/commBank-logo.svg" width="64" height="64" alt="Commonwealth Bank">
+                <span aria-hidden="true">Commonwealth<br>Bank</span>
+            </div>
+            <h1 id="logon-title">Log on to NetBank</h1>
+
+            <div class="sign-in-layout" aria-label="Log on screen layout">
+                <div class="field">
+                    <span class="field-label">Client number</span>
+                    <div class="field-display">
+                        <input class="field-input" id="client-number" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-label="Client number">
+                    </div>
+                </div>
+                <div class="field">
+                    <span class="field-label">Password</span>
+                    <div class="field-display">
+                        <input class="field-input" id="password" type="password" autocomplete="off" aria-label="Password">
+                        <span class="password-show">Show</span>
+                    </div>
+                </div>
+                <div class="remember">
+                    <span class="checkbox-outline" aria-hidden="true"></span>
+                    <p>Remember my client number <span>Don’t select this if anyone else uses this device</span></p>
+                </div>
+                <a class="logon-pill" href="account-overview.html">Log on</a>
+            </div>
+
+            <div class="terms">
+                <p>By logging on, you agree to our</p>
+                <p><span class="text-link">Electronic Banking Terms and Conditions</span></p>
+            </div>
+            <p class="help"><span class="text-link">Get help logging on</span></p>
+            <p class="support">Need financial support? <span class="text-link">Find out how we can help</span></p>
+        </section>
+
+        <aside class="promo" aria-labelledby="promo-title">
+            <div class="promo-art" aria-hidden="true">
+                <div class="bank-preview">
+                    <div class="preview-top">
+                        <span class="preview-diamond"></span>
+                        <span>Home</span>
+                        <span>Accounts</span>
+                        <span>Payments &amp; transfers</span>
+                    </div>
+                    <div class="preview-content">
+                        <div class="preview-left">
+                            <strong>Good morning</strong>
+                            <span class="preview-caption">Accounts</span>
+                            <div class="preview-table">
+                                <span></span><span></span><span></span><span></span>
+                            </div>
+                            <div class="preview-total"></div>
+                            <div class="preview-offer"></div>
+                        </div>
+                        <div class="preview-right">
+                            <span class="preview-caption">Quick actions</span>
+                            <div class="preview-actions">
+                                <span></span><span></span><span></span><span></span>
+                            </div>
+                            <span class="preview-caption">Frequently used</span>
+                            <div class="preview-actions preview-actions-muted">
+                                <span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="preview-footer"></div>
+                </div>
+            </div>
+            <div class="promo-copy">
+                <h2 id="promo-title">New look. Same secure logon.</h2>
+                <p>This is the first step to a smarter NetBank. The new experience is rolling out in stages, so you’ll see it as it becomes available to you.</p>
+                <span class="text-link">See what’s new</span>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="page-footer">
+        <span class="text-link">Terms of use</span> |
+        <span class="text-link">Security</span> |
+        <span class="text-link">Privacy</span>
+        © Commonwealth Bank of Australia 2026 ABN 48 123 123 124
+    </footer>
+</body>
+</html>
+
