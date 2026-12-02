@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="33px" viewBox="0 0 38 33" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.2 (57519) - http://www.bohemiancoding.com/sketch -->
+    <title>icon/backarrow@1.5x</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Global-Search---V2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="lg---978---1139---WAKANDA-Search---input-V2-w-search-result" transform="translate(-25.000000, -24.000000)" fill-rule="nonzero" stroke="#4F4C4D" stroke-width="3">
+            <g id="search-UI">
+                <g id="icon/backarrow" transform="translate(27.000000, 25.000000)">
+                    <polyline id="Path-2" points="14.1170847 0 0.0231291118 15.1578947 14.1170847 30.3157895"></polyline>
+                    <path d="M0.131373355,15.1578947 L35.161801,15.1578947" id="Path-3"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

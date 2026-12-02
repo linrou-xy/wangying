@@ -1,0 +1,118 @@
+:root {
+    color-scheme: light;
+    color: #172939;
+    background: #edf3f9;
+    font-family: system-ui, "Microsoft YaHei", sans-serif;
+    line-height: 1.5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    min-height: 100svh;
+    margin: 0;
+    padding: max(24px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right))
+        max(24px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+    place-items: center;
+}
+
+.login-card {
+    width: min(100%, 430px);
+    padding: clamp(22px, 7vw, 36px);
+    border: 1px solid #d9e3ec;
+    border-radius: 18px;
+    background: #fff;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(24px, 7vw, 30px);
+    line-height: 1.2;
+}
+
+.intro {
+    margin: 12px 0 22px;
+    color: #42576b;
+    font-size: .92rem;
+}
+
+.test-credentials {
+    display: grid;
+    gap: 8px;
+    margin: 0 0 22px;
+    padding: 14px;
+    border-radius: 10px;
+    background: #eaf3ff;
+}
+
+.test-credentials div {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.test-credentials dt {
+    font-size: .875rem;
+}
+
+.test-credentials dd {
+    margin: 0;
+    color: #153c72;
+    font-weight: 700;
+}
+
+form {
+    display: grid;
+    gap: 8px;
+}
+
+label {
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+input,
+button {
+    min-width: 0;
+    min-height: 46px;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 9px;
+    padding: 9px 11px;
+    border: 1px solid #8c9bad;
+    color: inherit;
+}
+
+input:focus-visible,
+button:focus-visible {
+    outline: 2px solid #194f89;
+    outline-offset: 3px;
+}
+
+button {
+    padding: 10px 16px;
+    border: 0;
+    background: #174d83;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #123e6c;
+}
+
+.login-status {
+    margin: 0 0 8px;
+    color: #982a1b;
+    font-size: .875rem;
+}

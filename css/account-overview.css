@@ -1,0 +1,254 @@
+@font-face {
+    font-family: "Dashboard Beacon";
+    src: url("resources/CBABeaconSans-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    color: #1c1c1c;
+    background: #f4f4f4;
+    font-family: "Dashboard Beacon", Arial, sans-serif;
+    font-size: 16px;
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, p, h1, h2, ul {
+    margin: 0;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+.symbol-library {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 480px);
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0 auto;
+    background: white;
+}
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: max(6px, env(safe-area-inset-top)) max(15px, env(safe-area-inset-right)) 30px max(15px, env(safe-area-inset-left));
+}
+
+.yello-tag {
+    display: inline-block;
+    padding: 3px 5px;
+    border: 1px solid #fbd962;
+    border-radius: 4px;
+    background: linear-gradient(94deg, #fffdf2, #ffda5d);
+    font-size: 13px;
+    line-height: 16px;
+}
+
+.search-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 52px;
+    margin-top: 12px;
+    padding: 0 13px;
+    border: 1px solid #e6e6e6;
+    border-radius: 8px;
+    background: #fdfdfd;
+    color: #646464;
+    font-size: 13px;
+}
+
+.line-icon {
+    display: block;
+    flex: none;
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.search-display .line-icon {
+    color: #151515;
+}
+
+.notifications {
+    margin-top: 29px;
+}
+
+.section-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.notifications h1 {
+    font-size: 20px;
+    line-height: 27px;
+}
+
+.notifications .section-row a {
+    color: inherit;
+    font-size: 16px;
+    text-underline-offset: 1px;
+}
+
+.notification {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 19px;
+    padding: 24px 0;
+    border-block: 1px solid #e6e6e6;
+    font-size: 13px;
+    line-height: 1.38;
+}
+
+.notification .line-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.notification .muted {
+    margin-top: 8px;
+    color: #666;
+}
+
+.account-card {
+    min-height: 128px;
+    margin-top: 26px;
+    padding: 16px 17px 15px;
+    border-radius: 9px 9px 0 0;
+    background: #ffeb26;
+}
+
+.account-card h2 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.more {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.account-value {
+    margin: 22px 0 3px;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.account-balance {
+    color: #48453a;
+    font-size: 13px;
+    text-align: right;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: clamp(8px, 3.5vw, 17px);
+    row-gap: 16px;
+    margin-top: 34px;
+}
+
+.feature-grid li {
+    text-align: center;
+    font-size: clamp(9px, 2.69vw, 12px);
+    line-height: 1.43;
+}
+
+.tile-icon {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    aspect-ratio: 1;
+    margin-bottom: 8px;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+    background: #fdfdfd;
+}
+
+.tile-icon-muted {
+    background: #f2f2f2;
+}
+
+.tile-icon .line-icon {
+    width: 40px;
+    height: 40px;
+    stroke-width: 1.15;
+}
+
+.accent-fill {
+    fill: #ffeb26;
+}
+
+.accent-line {
+    stroke: #ad9512;
+}
+
+.tab-bar {
+    position: sticky;
+    z-index: 1;
+    bottom: 0;
+    padding: 0 max(4px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(4px, env(safe-area-inset-left));
+    border-top: 9px solid #f5f5f5;
+    background: white;
+    box-shadow: inset 0 1px #efefef;
+}
+
+.tab-bar ul {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.tab-bar li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 0;
+    padding: 8px 2px 5px;
+    font-size: clamp(10px, 2.7vw, 12px);
+    white-space: nowrap;
+}
+
+.tab-bar .line-icon {
+    width: 26px;
+    height: 26px;
+}
+
+@media (max-width: 360px) {
+    .dashboard-main {
+        padding-inline: 11px;
+    }
+
+    .notification {
+        gap: 13px;
+    }
+
+    .tile-icon .line-icon {
+        width: 34px;
+        height: 34px;
+    }
+}
+
